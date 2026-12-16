@@ -80,7 +80,7 @@ The shopping cart uses browser Local Storage to retain cart information after re
 ## Deployment
 
 - **GitHub Repository:** https://github.com/chinmaya-sri/THIRANEX-TASK-5-ECOMMERCE
-- **Live Website:** To be added after deployment.
+- **Live Website:** https://thiranex-task-5-ecommerce.onrender.com
 
 ## Project Information
 
